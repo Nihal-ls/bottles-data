@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "brand": "Aquafina",
+    "capacity": "500ml",
+    "material": "Plastic",
+    "weight": "15g",
+    "lifespan": "Single-use",
+    "price": 20,
+    "image": "https://www.lundsandbyerlys.com/product_images/aquafina-purified-drinking-water-main.jpg"  
+    
+  },
+  {
+    "id": 2,
+    "brand": "Kinley",
+    "capacity": "1L",
+    "material": "Plastic",
+    "weight": "30g",
+    "lifespan": "Single-use",
+    "price": 35,
+    "image": "https://example.com/images/kinley-original.jpg"
+  },
+  {
+    "id": 3,
+    "brand": "Fiji",
+    "capacity": "750ml",
+    "material": "Plastic",
+    "weight": "25g",
+    "lifespan": "Single-use",
+    "price": 120,
+    "image": "https://www.fijiwater.com/sites/default/files/fiji_water_500ml_front_0.png"  
+    // example real-Fiji Water image 
+  },
+  {
+    "id": 4,
+    "brand": "Bisleri",
+    "capacity": "2L",
+    "material": "Plastic",
+    "weight": "40g",
+    "lifespan": "Single-use",
+    "price": 60,
+    "image": "https://example.com/images/bisleri-original.jpg"
+  },
+  {
+    "id": 5,
+    "brand": "Hydro Flask",
+    "capacity": "1L",
+    "material": "Stainless Steel",
+    "weight": "350g",
+    "lifespan": "5+ years (reusable)",
+    "price": 2500,
+    "image": "https://tcsurf.com/cdn/shop/files/32White_b9e9c328-d4a2-4ba2-b89e-e114847b0e78.jpg"  
+    // example real Hydro Flask image 
+  }
+]
